@@ -1,6 +1,4 @@
-# Hi, I'm Naufal Nabil
 
-Full-stack web and mobile developer. I build complete products — from the interface down to the API, database, and infrastructure — and keep them simple, useful, and easy to maintain.
 
 ```js
 const nabil = {
