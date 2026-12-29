@@ -5,7 +5,7 @@ const nabil = {
   name: "Naufal Nabil",
   roles: ["fullstack web developer", "mobile developer"],
 
-  about: "Full-stack web with Laravel and Vue, backend with Express, mobile with Flutter, and Linux for everything.",
+  about: "Full-stack web with Laravel and Vue, backend with Express, mobile with Flutter, & Linux 4 everything",
   dailyDriver: {
     os: "Arch Linux",
     wm: "Hyprland",
